@@ -811,7 +811,7 @@ function Hero() {
     return () => window.clearInterval(id);
   }, [subIndex]);
 
-  const name = "Abishek Nookahoti";
+  const name = "Abishek Nookathoti";
   const liveStatus = useLiveStatus();
 
   return (
