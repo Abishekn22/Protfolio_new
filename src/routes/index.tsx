@@ -419,10 +419,10 @@ function InterviewCalendar({
               disabled={blocked}
               onClick={() => handleDateSelect(day)}
               className={`h-7 w-full rounded-lg transition-all flex items-center justify-center font-medium ${selected
-                  ? "bg-ion text-background shadow-[0_0_12px_oklch(0.82_0.12_235/50%)]"
-                  : blocked
-                    ? "bg-destructive/10 text-destructive-foreground/30 line-through cursor-not-allowed border border-destructive/20"
-                    : "bg-white/[0.03] text-cream hover:bg-white/[0.08]"
+                ? "bg-ion text-background shadow-[0_0_12px_oklch(0.82_0.12_235/50%)]"
+                : blocked
+                  ? "bg-destructive/10 text-destructive-foreground/30 line-through cursor-not-allowed border border-destructive/20"
+                  : "bg-white/[0.03] text-cream hover:bg-white/[0.08]"
                 }`}
             >
               {day.getDate()}
@@ -443,8 +443,8 @@ function InterviewCalendar({
                 type="button"
                 onClick={() => setSelectedTime(slot)}
                 className={`rounded-lg px-2.5 py-1 transition-all ${selectedTime === slot
-                    ? "bg-cream text-background font-semibold"
-                    : "bg-white/[0.04] text-cream/80 hover:bg-white/[0.08] border border-border/30"
+                  ? "bg-cream text-background font-semibold"
+                  : "bg-white/[0.04] text-cream/80 hover:bg-white/[0.08] border border-border/30"
                   }`}
               >
                 {slot}
@@ -811,7 +811,7 @@ function Hero() {
     return () => window.clearInterval(id);
   }, [subIndex]);
 
-  const name = "Abishek Nookathoti";
+  const name = "Abishek Nookahoti";
   const liveStatus = useLiveStatus();
 
   return (

@@ -340,3 +340,11 @@ html.is-day {
   --foreground: oklch(0.97 0.015 85);
   --muted-foreground: oklch(0.78 0.02 80);
 }
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
